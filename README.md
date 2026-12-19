@@ -1,5 +1,11 @@
 # Terminal
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="Terminal: Offline-first, open source - no account, no telemetry." width="100%">
+</p>
+<!-- visual:end -->
+
 **A portable, single-file terminal with tabs and split panes — same promise as All4ONE and
 MyChrome: download one file, run it, delete it to uninstall. No installer, no registry, no admin
 rights.**
