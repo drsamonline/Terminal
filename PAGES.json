@@ -1,0 +1,7 @@
+{
+  "_what": "This repository's own statement about its web surfaces, read by forge's tools/page-guard.py.",
+  "site": false,
+  "why": "A terminal program, not a site: the product is one portable Rust binary, and today the tree holds the pane-tree and keymap model it will be built from (workspace.js, test-node.js) and no page at all. A desktop program has no web surface, so there is nothing to publish - and nothing was lost: this tree has never carried an .html file, and the README says in its first table that the binary is not built yet.",
+  "declared": "2026-12-22",
+  "by": "forge cycle (page-guard declared-no-site rule, WORKLIST row 14)"
+}
